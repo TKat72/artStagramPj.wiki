@@ -38,7 +38,7 @@ Users can sign up, log in, or log in as demo user.
 ## Likes
 * GET /likes : get all likes for post
 * GET /likes/?  : get all your liked posts 
-* POST /likes: like  post 
+* POST /likes: liked  post 
 * DELETE /likes/:likeId : unlike post
 
 
