@@ -20,6 +20,11 @@
 * R: I want  to able  to see  total amount of likes  for my posts 
 * D: I want to be able to  unlike the post
 
+# Tags
+* C: I want to be able to add a tag to my post 
+* R: I want  to able  to see all posts with  selected tag 
+* D: I want to be able to remove tag from my post 
+
 # Followers/following 
 * C: I want to be able  to fallow other people / other people to fallow me 
 * R: I want  to able   to see all my following  and all my followers 
