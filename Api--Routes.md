@@ -31,20 +31,20 @@ Users can sign up, log in, or log in as demo user.
 
 
 ## Tags
-GET /togs : get all tags 
-GET /tags/:tagId: get all post associated  with this tag
-POST /tags: add a new tag
+* GET /togs : get all tags 
+* GET /tags/:tagId: get all post associated  with this tag
+* POST /tags: add a new tag
 
 ## Likes
-GET /likes : get all likes for post
-GET /likes/?  : get all your liked posts 
-POST /likes: like  post 
-DELETE /likes/:likeId : unlike post
+* GET /likes : get all likes for post
+* GET /likes/?  : get all your liked posts 
+* POST /likes: like  post 
+* DELETE /likes/:likeId : unlike post
 
 
 ## Followers/ Follows
-GET /followers : get all followers
-GET /follows : get all follows 
-POST /follows:  follow  other user
-DELETE /follows/:follows :  unfollow user 
+* GET /followers : get all followers
+* GET /follows : get all follows 
+* POST /follows:  follow  other user
+* DELETE /follows/:follows :  unfollow user 
 
