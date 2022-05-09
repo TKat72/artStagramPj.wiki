@@ -17,6 +17,7 @@ Users can sign up, log in, or log in as demo user.
 ## Posts
 
 * GET /posts : get a list of all posts
+* GET /posts/:postId : get one post 
 * POST /posts : add a new post
 * PUT /post/:postId: edit details of a post
 * DELETE /post/:postId: delete a post
