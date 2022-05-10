@@ -1,5 +1,5 @@
 
-![Copy of Untitled Diagram2](https://user-images.githubusercontent.com/95830774/167501511-9243fe27-e5ed-4436-b291-b86e295c4b63.jpg)
+![bdSkm2](https://user-images.githubusercontent.com/95830774/167519209-9cd9dc9b-07fb-4b50-8d65-96e403f489e2.jpg)
 
 
 
@@ -28,13 +28,6 @@
 | updated_at     | timestamp |                           |
 
 
-## `Photos_in_Post`
-***
-| column name    | data type | details                   |
-|----------------|-----------|---------------------------|
-| photo_id       | integer   | not null , foreign key    |
-| post_id        | integer   | not null, foreign key     |
-
 
 ## `Photos`
 ***
@@ -42,6 +35,7 @@
 |----------------|-----------|---------------------------|
 | id.            | integer   | not null, primary key     |
 | user_id        | integer   | not null , foreign key    |
+| post_id.       | integer   |not null , foreign key     |  
 | photo_url      | String    | not null.                 |  
  
 
